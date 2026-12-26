@@ -30,6 +30,8 @@ enum TargetOs {
     // Kept for cross-target library discovery; constructed only in macOS builds and tests.
     #[cfg_attr(not(target_os = "macos"), allow(dead_code))]
     Macos,
+    // Kept for cross-target library discovery; constructed only in Windows builds and tests.
+    #[cfg_attr(not(target_os = "windows"), allow(dead_code))]
     Windows,
     // Kept for cross-target library discovery; constructed only on unsupported target OSes and tests.
     #[cfg_attr(
